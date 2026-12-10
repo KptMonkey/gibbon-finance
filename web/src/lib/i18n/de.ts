@@ -183,19 +183,11 @@ export const de: Messages = {
 		setAfter: ' fest.',
 		missingPicture: (n: number) => `Bild ${n} fehlt.`,
 		pictureAlt: (n: number, of: number) => `Zielbild ${n} von ${of}`,
-		progress: 'Fortschritt',
-		ofTarget: (amount: string) => `von ${amount}`,
-		picture: (n: number, of: number) => `Bild ${n} von ${of}`,
-		lastPicture: 'letztes Bild',
-		nextAt: (amount: string) => `nächstes ab ${amount}`,
 		noPicturesBefore: 'Noch keine Bilder. Füge sie unter',
 		noPicturesAfter: ' hinzu.',
-		targetDate: (date: string) => `Zieldatum ${date}.`,
 		datePassed: 'Das Zieldatum ist vorbei.',
 		notReached: 'Im Basisfall wird das Ziel nicht innerhalb von 50 Jahren erreicht.',
-		inTime: (date: string) => `Im Basisfall wird es am ${date} erreicht, rechtzeitig.`,
-		late: (date: string) => `Im Basisfall wird es am ${date} erreicht, zu spät.`,
-		valueOf: (date: string) => `Wert vom ${date}.`,
+		reaches: (date: string) => `Im Basisfall wird es am ${date} erreicht.`,
 		unvalued: (n: number) =>
 			n === 1
 				? '1 Position hat keinen Wert, daher ist der Fortschritt zu niedrig.'

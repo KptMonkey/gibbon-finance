@@ -3,16 +3,18 @@
 
 	interface Props {
 		title?: string;
+		// A large title in the middle, for a card that is mostly a picture and one number.
+		bigTitle?: boolean;
 		children: Snippet;
 		actions?: Snippet;
 	}
 
-	let { title, children, actions }: Props = $props();
+	let { title, bigTitle = false,children, actions }: Props = $props();
 </script>
 
 <section class="card">
 	{#if title || actions}
-		<header>
+		<header class:big={bigTitle}>
 			{#if title}<h2>{title}</h2>{/if}
 			{#if actions}<div class="actions">{@render actions()}</div>{/if}
 		</header>
@@ -38,10 +40,16 @@
 		gap: var(--space-3);
 		margin-bottom: var(--space-4);
 	}
+	header.big {
+		justify-content: center;
+	}
 	h2 {
 		margin: 0;
 		font-size: var(--text-md);
 		font-weight: var(--weight-bold);
 		color: var(--ink-2);
+	}
+	header.big h2 {
+		font-size: var(--text-xl);
 	}
 </style>

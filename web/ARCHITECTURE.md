@@ -113,10 +113,12 @@ arithmetic happen in Python. The UI never recalculates a total, a fee, a gain or
    `value`) is a dashed horizontal line (`--chart-reference`). Both widen the domains and appear
    in the table twin (two columns, and a footer row).
    `GoalCard` (after `HeroCard`, `side`) shows the user's picture of the current value (the API
-   names it; it swaps at its threshold, without a transition), the progress, with two or more
-   pictures which one shows and where the next starts, and, with a target date, whether the base
-   case is in time. The picture is shown whole at card width, at most 24rem high; one that does
-   not load is replaced by a note. Without pictures a note links to Config → Goal.
+   names it; it swaps at its threshold, without a transition), the progress as a bare
+   percentage and, with a target date, when the base case reaches the goal, without saying whether
+   that is in time. Title (as large as the number), number and that sentence are centred;
+   neither the target date nor the valuation date is printed. The picture is shown
+   whole at card width, at most 24rem high; one that does not load is replaced by a note. Without
+   pictures a note links to Config → Goal.
    `ProjectionCard` (after `BenchmarkCard`) shows the three rates with their source years, a
    `LineChart` (base as the line, pessimistic to optimistic as the band, the target as the
    reference), a table of when each case reaches the goal, and a "Nominal / Today's money"

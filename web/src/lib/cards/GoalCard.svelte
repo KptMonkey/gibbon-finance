@@ -3,8 +3,7 @@
 	import Banner from '../components/ui/Banner.svelte';
 	import Card from '../components/ui/Card.svelte';
 	import EmptyState from '../components/ui/EmptyState.svelte';
-	import StatTile from '../components/ui/StatTile.svelte';
-	import { formatAmount, formatDate, formatPercent } from '../format';
+	import { formatDate, formatPercent } from '../format';
 	import type { DashboardResponse } from '../generated/api-types';
 	import { messages } from '../i18n/i18n.svelte';
 
@@ -21,7 +20,7 @@
 	let failed = $state<string | null>(null);
 </script>
 
-<Card title={t.goal.title}>
+<Card title={t.goal.title} bigTitle>
 	{#if data.goal_error !== null}
 		<Banner tone="warn" title={t.goal.unusable}>{data.goal_error}</Banner>
 	{:else if goal === null}
@@ -44,20 +43,7 @@
 			{/if}
 		{/if}
 
-		<div class="tiles">
-			<StatTile label={t.goal.progress}>
-				{#snippet value()}{formatPercent(goal.progress_pct)}{/snippet}
-				{t.goal.ofTarget(formatAmount(goal.target, 'EUR'))}
-			</StatTile>
-			{#if goal.image_index !== null && goal.image_count > 1}
-				<StatTile
-					label={t.goal.picture(goal.image_index + 1, goal.image_count)}
-					value={goal.next_image_amount === null
-						? t.goal.lastPicture
-						: t.goal.nextAt(formatAmount(goal.next_image_amount, 'EUR'))}
-				/>
-			{/if}
-		</div>
+		<p class="progress">{formatPercent(goal.progress_pct)}</p>
 
 		{#if goal.image_count === 0}
 			<p class="note">
@@ -66,30 +52,24 @@
 			</p>
 		{/if}
 
-		{#if goal.target_date !== null}
-			<p class="note">
-				{t.goal.targetDate(formatDate(goal.target_date))}
+		{#if goal.target_date !== null && (projection?.target_date_passed || base !== null)}
+			<p class="note outlook">
 				{#if projection?.target_date_passed}
 					{t.goal.datePassed}
 				{:else if base !== null}
 					{#if base.reach_date === null}
 						{t.goal.notReached}
-					{:else if base.on_time}
-						{t.goal.inTime(formatDate(base.reach_date))}
 					{:else}
-						{t.goal.late(formatDate(base.reach_date))}
+						{t.goal.reaches(formatDate(base.reach_date))}
 					{/if}
 				{/if}
 			</p>
 		{/if}
 
-		{#if summary !== null}
-			<p class="note">{t.goal.valueOf(formatDate(summary.as_of))}</p>
-			{#if summary.positions_unvalued > 0}
-				<p class="note">
-					{t.goal.unvalued(summary.positions_unvalued)}
-				</p>
-			{/if}
+		{#if summary !== null && summary.positions_unvalued > 0}
+			<p class="note">
+				{t.goal.unvalued(summary.positions_unvalued)}
+			</p>
 		{/if}
 	{/if}
 </Card>
@@ -104,15 +84,18 @@
 		object-fit: contain;
 		border-radius: var(--radius-md);
 	}
-	.tiles {
-		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
-		gap: var(--space-3);
+	.progress {
 		margin: var(--space-4) 0;
+		text-align: center;
+		font-size: var(--text-xl);
+		font-weight: var(--weight-bold);
 	}
 	.note {
 		margin: var(--space-1) 0;
 		color: var(--ink-2);
 		font-size: var(--text-sm);
+	}
+	.outlook {
+		text-align: center;
 	}
 </style>
