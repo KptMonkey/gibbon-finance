@@ -1,0 +1,12 @@
+data/
+build/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+web/node_modules/
+web/.svelte-kit/
+web/build/
+.DS_Store
+CLAUDE.md
+docs/plans

@@ -1,0 +1,127 @@
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	background: var(--page);
+}
+
+body {
+	margin: 0;
+	background: var(--page);
+	color: var(--ink);
+	font-family: var(--font);
+	font-size: var(--text-md);
+	font-weight: var(--weight-regular);
+	line-height: 1.5;
+	-webkit-text-size-adjust: 100%;
+}
+
+a {
+	color: var(--accent-text);
+}
+
+:focus-visible {
+	outline: var(--line-width) solid var(--accent-line);
+	outline-offset: var(--line-width);
+}
+
+/* Theme change and hover states fade. */
+body,
+a,
+button {
+	transition:
+		background-color var(--motion-base) var(--ease-out),
+		color var(--motion-base) var(--ease-out),
+		border-color var(--motion-base) var(--ease-out);
+}
+
+/* The editors on /config share these. Global classes, so no editor styles a child by element. */
+.pill-button {
+	min-height: var(--touch-min);
+	min-width: var(--touch-min);
+	padding: var(--space-2) var(--space-4);
+	border: var(--hairline) solid var(--line-strong);
+	border-radius: var(--radius-pill);
+	background: var(--surface-1);
+	font: inherit;
+	font-size: var(--text-sm);
+	font-weight: var(--weight-medium);
+	color: var(--ink);
+	cursor: pointer;
+}
+.pill-button:disabled {
+	color: var(--ink-3);
+	cursor: default;
+}
+.pill-button.primary:not(:disabled) {
+	border-color: var(--accent);
+	background: var(--accent);
+	color: var(--on-accent);
+}
+.editor-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--space-2);
+	margin-top: var(--space-4);
+}
+.editor-note {
+	color: var(--ink-2);
+	font-size: var(--text-sm);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+/* Text for screen readers only. */
+.sr-only {
+	position: absolute;
+	width: var(--hairline);
+	height: var(--hairline);
+	margin: calc(-1 * var(--hairline));
+	padding: 0;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+	border: 0;
+}
+
+/* The colour of a part of a whole, picked by `charts/tones.ts`. */
+.series-1 {
+	--tone: var(--series-1);
+}
+.series-2 {
+	--tone: var(--series-2);
+}
+.series-3 {
+	--tone: var(--series-3);
+}
+.series-4 {
+	--tone: var(--series-4);
+}
+.series-5 {
+	--tone: var(--series-5);
+}
+.series-6 {
+	--tone: var(--series-6);
+}
+.series-7 {
+	--tone: var(--series-7);
+}
+.other {
+	--tone: var(--series-other);
+}
+.none {
+	--tone: transparent;
+}

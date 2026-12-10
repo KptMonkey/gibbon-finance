@@ -1,0 +1,100 @@
+event_id,type,date,time,isin,name,qty,price,gross_amount,fee,kapst,soli,withholding_tax,net_amount,currency,venue,realized_gain_ing,source_module,source_file
+demo:900000001.001,buy,2021-01-08,12:44:51,XX0DEMOSMLL6,Demo Small Cap ETF,8.8521,33.89,300.00,0,0,0,0,300.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000002.001,buy,2021-02-08,09:25:43,XX0DEMOWRLD1,Demo World ETF,6.7453,59.30,400.00,0,0,0,0,400.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000003.001,buy,2021-03-10,16:10:36,XX0DEMOTECH2,Demo Tech Inc.,3,79.19,237.57,4.90,0,0,0,242.47,EUR,Demo Exchange,,demo,demo.csv
+demo:900000004.001,buy,2021-04-13,15:52:32,XX0DEMOENRG4,Demo Energy plc,50,40.15,2007.50,4.90,0,0,0,2012.40,EUR,Demo Exchange,,demo,demo.csv
+demo:900000005.001,buy,2021-05-10,16:55:31,XX0DEMOWRLD1,Demo World ETF,6.1671,64.86,400.00,0,0,0,0,400.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000006.001,buy,2021-05-11,12:49:29,XX0DEMOHLTH5,Demo Health Corp,15,95.00,1425.00,4.90,0,0,0,1429.90,EUR,Demo Exchange,,demo,demo.csv
+demo:900000007.001,buy,2021-06-15,09:43:22,XX0DEMOBANK3,Demo Bank AG,20,56.04,1120.80,4.90,0,0,0,1125.70,EUR,Demo Exchange,,demo,demo.csv
+demo:900000008.001,buy,2021-07-08,10:38:16,XX0DEMOSMLL6,Demo Small Cap ETF,8.4674,35.43,300.00,0,0,0,0,300.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000009.001,buy,2021-08-09,10:57:44,XX0DEMOWRLD1,Demo World ETF,6.4840,61.69,400.00,0,0,0,0,400.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000010.001,buy,2021-09-14,16:17:30,XX0DEMOTECH2,Demo Tech Inc.,2,92.59,185.18,4.90,0,0,0,190.08,EUR,Demo Exchange,,demo,demo.csv
+demo:900000011.001,buy,2021-10-12,14:30:24,XX0DEMOENRG4,Demo Energy plc,40,35.58,1423.20,4.90,0,0,0,1428.10,EUR,Demo Exchange,,demo,demo.csv
+demo:900000012.001,buy,2021-11-08,10:13:51,XX0DEMOWRLD1,Demo World ETF,6.2529,63.97,400.00,0,0,0,0,400.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000013.001,buy,2021-12-07,09:10:50,XX0DEMOHLTH5,Demo Health Corp,20,97.76,1955.20,4.90,0,0,0,1960.10,EUR,Demo Exchange,,demo,demo.csv
+demo:900000014.001,buy,2022-01-10,13:01:06,XX0DEMOSMLL6,Demo Small Cap ETF,7.7700,38.61,300.00,0,0,0,0,300.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000015.001,buy,2022-02-08,09:36:53,XX0DEMOWRLD1,Demo World ETF,5.7720,69.30,400.00,0,0,0,0,400.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000016.001,buy,2022-02-08,15:29:44,XX0DEMOTECH2,Demo Tech Inc.,3,94.64,283.92,4.90,0,0,0,288.82,EUR,Demo Exchange,,demo,demo.csv
+demo:900000067.001,buy,2022-02-08,11:35:27,XX0DEMOEMRG7,Demo Emerging ETF,5.5370,27.09,150.00,0,0,0,0,150.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000017.001,buy,2022-03-15,09:02:58,XX0DEMOENRG4,Demo Energy plc,60,36.45,2187.00,4.90,0,0,0,2191.90,EUR,Demo Exchange,,demo,demo.csv
+demo:900000018.001,buy,2022-04-05,16:02:46,XX0DEMOBANK3,Demo Bank AG,25,58.88,1472.00,4.90,0,0,0,1476.90,EUR,Demo Exchange,,demo,demo.csv
+demo:900000019.001,buy,2022-05-09,10:09:32,XX0DEMOWRLD1,Demo World ETF,5.8918,67.89,399.99,0,0,0,0,399.99,EUR,Demo Exchange,,demo,demo.csv
+demo:900000068.001,buy,2022-05-09,12:22:23,XX0DEMOEMRG7,Demo Emerging ETF,5.4486,27.53,150.00,0,0,0,0,150.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000020.001,buy,2022-07-08,13:30:02,XX0DEMOSMLL6,Demo Small Cap ETF,7.9407,37.78,300.00,0,0,0,0,300.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000021.001,buy,2022-08-08,13:06:20,XX0DEMOWRLD1,Demo World ETF,5.5756,71.74,399.99,0,0,0,0,399.99,EUR,Demo Exchange,,demo,demo.csv
+demo:900000069.001,buy,2022-08-08,13:31:57,XX0DEMOEMRG7,Demo Emerging ETF,5.5699,26.93,150.00,0,0,0,0,150.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000022.001,buy,2022-08-09,14:01:29,XX0DEMOHLTH5,Demo Health Corp,25,99.13,2478.25,4.90,0,0,0,2483.15,EUR,Demo Exchange,,demo,demo.csv
+demo:900000023.001,buy,2022-09-13,11:21:52,XX0DEMOENRG4,Demo Energy plc,50,32.54,1627.00,4.90,0,0,0,1631.90,EUR,Demo Exchange,,demo,demo.csv
+demo:900000024.001,sell,2022-10-11,10:42:10,XX0DEMOBANK3,Demo Bank AG,30,61.99,1859.70,4.90,0,0,0,1854.80,EUR,Demo Exchange,-245.20,demo,demo.csv
+demo:900000025.001,buy,2022-11-08,09:26:07,XX0DEMOWRLD1,Demo World ETF,5.4075,73.97,399.99,0,0,0,0,399.99,EUR,Demo Exchange,,demo,demo.csv
+demo:900000070.001,buy,2022-11-08,11:27:09,XX0DEMOEMRG7,Demo Emerging ETF,5.3380,28.10,150.00,0,0,0,0,150.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000026.001,buy,2022-11-15,11:15:29,XX0DEMOTECH2,Demo Tech Inc.,2,111.79,223.58,4.90,0,0,0,228.48,EUR,Demo Exchange,,demo,demo.csv
+demo:900000027.001,buy,2023-01-09,09:51:21,XX0DEMOSMLL6,Demo Small Cap ETF,7.2551,41.35,300.00,0,0,0,0,300.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000028.001,buy,2023-01-17,15:27:32,XX0DEMOBANK3,Demo Bank AG,30,59.98,1799.40,4.90,0,0,0,1804.30,EUR,Demo Exchange,,demo,demo.csv
+demo:900000029.001,buy,2023-02-08,14:52:34,XX0DEMOWRLD1,Demo World ETF,5.1282,78.00,400.00,0,0,0,0,400.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000071.001,buy,2023-02-08,11:40:46,XX0DEMOEMRG7,Demo Emerging ETF,5.5824,26.87,150.00,0,0,0,0,150.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000030.001,buy,2023-03-07,09:51:45,XX0DEMOTECH2,Demo Tech Inc.,3,122.15,366.45,4.90,0,0,0,371.35,EUR,Demo Exchange,,demo,demo.csv
+demo:900000072.001,buy,2023-03-08,16:02:17,XX0DEMOBOND8,Demo Bond ETF,4.0716,49.12,200.00,0,0,0,0,200.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000031.001,buy,2023-05-08,11:44:36,XX0DEMOWRLD1,Demo World ETF,5.3226,75.15,399.99,0,0,0,0,399.99,EUR,Demo Exchange,,demo,demo.csv
+demo:900000073.001,buy,2023-05-08,09:24:42,XX0DEMOEMRG7,Demo Emerging ETF,5.4684,27.43,150.00,0,0,0,0,150.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000032.001,buy,2023-05-16,13:40:29,XX0DEMOENRG4,Demo Energy plc,80,29.28,2342.40,4.90,0,0,0,2347.30,EUR,Demo Exchange,,demo,demo.csv
+demo:900000074.001,buy,2023-06-08,14:22:04,XX0DEMOBOND8,Demo Bond ETF,4.0024,49.97,200.00,0,0,0,0,200.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000033.001,buy,2023-07-10,15:43:16,XX0DEMOSMLL6,Demo Small Cap ETF,7.5681,39.64,300.00,0,0,0,0,300.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000034.001,buy,2023-08-08,16:55:27,XX0DEMOWRLD1,Demo World ETF,5.1222,78.09,399.99,0,0,0,0,399.99,EUR,Demo Exchange,,demo,demo.csv
+demo:900000075.001,buy,2023-08-08,12:42:59,XX0DEMOEMRG7,Demo Emerging ETF,5.4151,27.70,150.00,0,0,0,0,150.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000076.001,buy,2023-09-08,11:22:33,XX0DEMOBOND8,Demo Bond ETF,4.0916,48.88,200.00,0,0,0,0,200.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000035.001,buy,2023-09-12,10:03:32,XX0DEMOTECH2,Demo Tech Inc.,10,30.95,309.50,4.90,0,0,0,314.40,EUR,Demo Exchange,,demo,demo.csv
+demo:900000036.001,buy,2023-10-10,16:57:17,XX0DEMOHLTH5,Demo Health Corp,20,110.05,2201.00,4.90,0,0,0,2205.90,EUR,Demo Exchange,,demo,demo.csv
+demo:900000037.001,buy,2023-11-08,09:06:58,XX0DEMOWRLD1,Demo World ETF,4.8673,82.18,399.99,0,0,0,0,399.99,EUR,Demo Exchange,,demo,demo.csv
+demo:900000077.001,buy,2023-11-08,14:18:11,XX0DEMOEMRG7,Demo Emerging ETF,5.1055,29.38,150.00,0,0,0,0,150.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000078.001,buy,2023-12-08,09:09:45,XX0DEMOBOND8,Demo Bond ETF,3.8865,51.46,200.00,0,0,0,0,200.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000038.001,buy,2024-01-08,15:51:59,XX0DEMOSMLL6,Demo Small Cap ETF,6.9092,43.42,300.00,0,0,0,0,300.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000039.001,buy,2024-02-08,15:59:07,XX0DEMOWRLD1,Demo World ETF,4.8756,82.04,399.99,0,0,0,0,399.99,EUR,Demo Exchange,,demo,demo.csv
+demo:900000079.001,buy,2024-02-08,10:26:37,XX0DEMOEMRG7,Demo Emerging ETF,5.0556,29.67,150.00,0,0,0,0,150.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000040.001,buy,2024-02-13,10:33:37,XX0DEMOENRG4,Demo Energy plc,60,26.86,1611.60,4.90,0,0,0,1616.50,EUR,Demo Exchange,,demo,demo.csv
+demo:900000080.001,buy,2024-03-08,09:24:28,XX0DEMOBOND8,Demo Bond ETF,4.1211,48.53,200.00,0,0,0,0,200.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000041.001,buy,2024-04-09,11:07:36,XX0DEMOTECH2,Demo Tech Inc.,6,34.45,206.70,4.90,0,0,0,211.60,EUR,Demo Exchange,,demo,demo.csv
+demo:900000042.001,buy,2024-05-08,10:02:02,XX0DEMOWRLD1,Demo World ETF,4.4999,88.89,400.00,0,0,0,0,400.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000081.001,buy,2024-05-08,11:20:46,XX0DEMOEMRG7,Demo Emerging ETF,5.0505,29.70,150.00,0,0,0,0,150.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000043.001,buy,2024-05-14,14:20:22,XX0DEMOBANK3,Demo Bank AG,20,62.59,1251.80,4.90,0,0,0,1256.70,EUR,Demo Exchange,,demo,demo.csv
+demo:900000082.001,buy,2024-06-10,12:12:03,XX0DEMOBOND8,Demo Bond ETF,4.1814,47.83,200.00,0,0,0,0,200.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000044.001,buy,2024-07-08,12:42:41,XX0DEMOSMLL6,Demo Small Cap ETF,6.7129,44.69,300.00,0,0,0,0,300.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000045.001,buy,2024-08-08,12:12:16,XX0DEMOWRLD1,Demo World ETF,4.4637,89.61,399.99,0,0,0,0,399.99,EUR,Demo Exchange,,demo,demo.csv
+demo:900000083.001,buy,2024-08-08,14:21:21,XX0DEMOEMRG7,Demo Emerging ETF,5.0968,29.43,150.00,0,0,0,0,150.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000084.001,buy,2024-09-09,13:49:35,XX0DEMOBOND8,Demo Bond ETF,4.2025,47.59,200.00,0,0,0,0,200.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000046.001,buy,2024-09-10,15:57:25,XX0DEMOHLTH5,Demo Health Corp,25,114.34,2858.50,4.90,0,0,0,2863.40,EUR,Demo Exchange,,demo,demo.csv
+demo:900000047.001,buy,2024-11-08,12:28:02,XX0DEMOWRLD1,Demo World ETF,4.3970,90.97,400.00,0,0,0,0,400.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000085.001,buy,2024-11-08,16:33:41,XX0DEMOEMRG7,Demo Emerging ETF,5.0066,29.96,150.00,0,0,0,0,150.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000048.001,sell,2024-11-12,11:55:51,XX0DEMOTECH2,Demo Tech Inc.,15,38.65,579.75,4.90,0,0,0,574.85,EUR,Demo Exchange,261.10,demo,demo.csv
+demo:900000086.001,buy,2024-12-09,13:54:18,XX0DEMOBOND8,Demo Bond ETF,4.0201,49.75,200.00,0,0,0,0,200.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000049.001,buy,2025-01-08,14:51:10,XX0DEMOSMLL6,Demo Small Cap ETF,6.9637,43.08,300.00,0,0,0,0,300.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000050.001,sell,2025-01-14,10:15:30,XX0DEMOENRG4,Demo Energy plc,100,25.91,2591.00,4.90,0,0,0,2586.10,EUR,Demo Exchange,-1219.72,demo,demo.csv
+demo:900000051.001,buy,2025-02-10,15:01:05,XX0DEMOWRLD1,Demo World ETF,4.5310,88.28,400.00,0,0,0,0,400.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000087.001,buy,2025-02-10,12:32:03,XX0DEMOEMRG7,Demo Emerging ETF,4.6875,32.00,150.00,0,0,0,0,150.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000052.001,buy,2025-02-11,11:38:43,XX0DEMOTECH2,Demo Tech Inc.,8,43.29,346.32,4.90,0,0,0,351.22,EUR,Demo Exchange,,demo,demo.csv
+demo:900000088.001,buy,2025-03-10,15:30:02,XX0DEMOBOND8,Demo Bond ETF,4.1937,47.69,200.00,0,0,0,0,200.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000053.001,buy,2025-03-18,13:45:41,XX0DEMOBANK3,Demo Bank AG,15,69.14,1037.10,4.90,0,0,0,1042.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000054.001,buy,2025-05-08,09:00:07,XX0DEMOWRLD1,Demo World ETF,4.3001,93.02,400.00,0,0,0,0,400.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000089.001,buy,2025-05-08,14:15:22,XX0DEMOEMRG7,Demo Emerging ETF,4.8780,30.75,150.00,0,0,0,0,150.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000090.001,buy,2025-06-09,15:28:39,XX0DEMOBOND8,Demo Bond ETF,3.9920,50.10,200.00,0,0,0,0,200.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000055.001,sell,2025-06-10,10:03:55,XX0DEMOBANK3,Demo Bank AG,50,64.62,3231.00,4.90,0,0,0,3226.10,EUR,Demo Exchange,218.88,demo,demo.csv
+demo:900000056.001,buy,2025-07-08,12:50:12,XX0DEMOSMLL6,Demo Small Cap ETF,6.4460,46.54,300.00,0,0,0,0,300.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000057.001,buy,2025-08-08,13:39:46,XX0DEMOWRLD1,Demo World ETF,4.1382,96.66,400.00,0,0,0,0,400.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000091.001,buy,2025-08-08,09:44:22,XX0DEMOEMRG7,Demo Emerging ETF,5.0050,29.97,150.00,0,0,0,0,150.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000092.001,buy,2025-09-08,13:31:40,XX0DEMOBOND8,Demo Bond ETF,3.8872,51.45,200.00,0,0,0,0,200.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000058.001,buy,2025-11-10,14:22:05,XX0DEMOWRLD1,Demo World ETF,4.2180,94.83,399.99,0,0,0,0,399.99,EUR,Demo Exchange,,demo,demo.csv
+demo:900000093.001,buy,2025-11-10,10:59:56,XX0DEMOEMRG7,Demo Emerging ETF,4.8123,31.17,150.00,0,0,0,0,150.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000094.001,buy,2025-12-08,14:49:48,XX0DEMOBOND8,Demo Bond ETF,3.9525,50.60,200.00,0,0,0,0,200.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000059.001,buy,2026-01-08,14:19:20,XX0DEMOSMLL6,Demo Small Cap ETF,6.4585,46.45,300.00,0,0,0,0,300.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000060.001,buy,2026-02-09,12:04:16,XX0DEMOWRLD1,Demo World ETF,3.9992,100.02,400.00,0,0,0,0,400.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000095.001,buy,2026-02-09,16:49:46,XX0DEMOEMRG7,Demo Emerging ETF,4.8076,31.20,150.00,0,0,0,0,150.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000061.001,buy,2026-02-10,09:17:26,XX0DEMOBANK3,Demo Bank AG,10,73.18,731.80,4.90,0,0,0,736.70,EUR,Demo Exchange,,demo,demo.csv
+demo:900000096.001,buy,2026-03-09,15:34:44,XX0DEMOBOND8,Demo Bond ETF,4.1382,48.33,200.00,0,0,0,0,200.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000062.001,sell,2026-03-10,16:29:57,XX0DEMOHLTH5,Demo Health Corp,40,121.20,4848.00,4.90,0,0,0,4843.10,EUR,Demo Exchange,956.47,demo,demo.csv
+demo:900000063.001,sell,2026-04-14,14:56:14,XX0DEMOTECH2,Demo Tech Inc.,8,49.53,396.24,4.90,0,0,0,391.34,EUR,Demo Exchange,200.34,demo,demo.csv
+demo:900000064.001,buy,2026-05-08,16:38:16,XX0DEMOWRLD1,Demo World ETF,3.8443,104.05,400.00,0,0,0,0,400.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000097.001,buy,2026-05-08,11:36:09,XX0DEMOEMRG7,Demo Emerging ETF,4.4027,34.07,150.00,0,0,0,0,150.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000098.001,buy,2026-06-08,16:39:17,XX0DEMOBOND8,Demo Bond ETF,4.0201,49.75,200.00,0,0,0,0,200.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000065.001,buy,2026-07-08,14:06:54,XX0DEMOSMLL6,Demo Small Cap ETF,5.9090,50.77,300.00,0,0,0,0,300.00,EUR,Demo Exchange,,demo,demo.csv
+demo:900000066.001,buy,2026-08-10,09:25:15,XX0DEMOWRLD1,Demo World ETF,3.6123,110.73,399.99,0,0,0,0,399.99,EUR,Demo Exchange,,demo,demo.csv
+demo:900000099.001,buy,2026-08-10,13:57:01,XX0DEMOEMRG7,Demo Emerging ETF,4.7169,31.80,150.00,0,0,0,0,150.00,EUR,Demo Exchange,,demo,demo.csv

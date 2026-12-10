@@ -1,0 +1,51 @@
+Depotinhaber: REDACTEDREDACTED
+Direkt-Depot Nr.: REDACTED
+Herrn
+Datum: 22.05.2024
+REDACTED
+Seite: 1 von 2
+REDACTED
+REDACTED
+Wertpapierabrechnung Verkauf
+Ordernummer 100000007.001
+ISIN (WKN) KYEXAMPLE089 (EX0008)
+Wertpapierbezeichnung Example Commerce Inc. Registered Shares A o.N.
+Nominale Stück 20,00
+Kurs EUR 45,005
+Handelsplatz Direkthandel
+Ausführungstag / -zeit 22.05.2024 um 19:35:48 Uhr
+Kurswert EUR 900,10
+Kapitalertragsteuer 25,00% EUR 18,00
+Solidaritätszuschlag 5,50% EUR 0,99
+Provision EUR 7,00
+Endbetrag zu Ihren Gunsten EUR 874,11
+Abrechnungs-IBAN REDACTED
+Valuta 24.05.2024
+Wertpapiere zulasten Wertpapierrechnung Hongkong.
+Jahressteuerbescheinigungfolgt.
+Weiter geht es auf Seite 2.
+T_REDACTED
+ING-DiBa AG · 60628 Frankfurt am Main
+Example Bank AG · Example Street 1 · 12345 Example City
+Depotinhaber: REDACTEDREDACTED
+Direkt-Depot Nr.: REDACTED
+Datum: 22.05.2024
+Seite: 2 von 2
+Ordernummer 100000007.001
+ISIN (WKN) KYEXAMPLE089 (EX0008)
+Veräußerungsgewinn nach Differenzmethode 76,00 EUR
+KapSt-pflichtiger Kapitalertrag 76,00 EUR
+Bemessungsgrundlage für KapSt vor Quellensteuer 76,00 EUR
+Mit Verrechnungstopf ausländ. Quellensteuer verrechnet -1,00 EUR
+Auf Kapitalertrag angerechn. ausl. QuSt -4,00 EUR
+Bemessungsgrundlage für KapSt 72,00 EUR
+Verrechnungstopf Aktien vor Geschäft 0,00 EUR
+Verrechnungstopf Aktien nach Geschäft 0,00 EUR
+Verrechnungstopf Allgemein vor Geschäft 0,00 EUR
+Verrechnungstopf Allgemein nach Geschäft 0,00 EUR
+Verrechnungstopf ausländ. Quellensteuer vor Geschäft 1,00 EUR
+Verrechnungstopf ausländ. Quellensteuer nach Geschäft 0,00 EUR
+Sparer-Pauschbetrag nach Geschäft 0,00 EUR
+Es wurde keine Kirchensteuer einbehalten.
+BeiFragenbesuchenSieunseinfachunterwww.ing.de/wertpapierwissen-dagibtesvieleschnelle
+Antworten.OdersendenSieunseineE-Mailaninfo@ing.de.

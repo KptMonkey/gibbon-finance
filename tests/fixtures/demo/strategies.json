@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "strategies": [
+    {
+      "id": "core",
+      "name": "Core",
+      "band_pp": "5",
+      "members": [
+        {
+          "isin": "XX0DEMOWRLD1",
+          "target_pct": "70"
+        },
+        {
+          "isin": "XX0DEMOEMRG7",
+          "target_pct": "30"
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "name": "Safety",
+      "band_pp": "5",
+      "members": [
+        {
+          "isin": "XX0DEMOBOND8",
+          "target_pct": "100"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+kind,date,isin,new_isin,ratio,qty,cost,note
+opening_lot,2020-12-31,XX0DEMOBANK3,,,40,2800.00,Held before the first statement (demo)
+split,2023-06-15,XX0DEMOTECH2,,4,,,4-for-1 split (demo)

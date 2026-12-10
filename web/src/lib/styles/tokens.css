@@ -1,0 +1,182 @@
+/*
+ * Design tokens. The only file that holds colour, size or duration values.
+ * Components use var(--token) and write no hex, pixel or duration of their own.
+ * One exception: a media query cannot read a variable, so the two breakpoints
+ * (640px and 1024px, see --bp-* below) are written out where they are used.
+ *
+ * Light is the default. Dark is declared twice with the same values: once for the system
+ * setting (unless the user picked light) and once for an explicit pick. tests/test_design_tokens.py
+ * checks that the two blocks match and that the colour pairs have enough contrast.
+ */
+:root {
+	color-scheme: light;
+
+	/* Surfaces and lines */
+	--page: #fff8f1;
+	--surface-1: #ffffff;
+	--surface-2: #fbefe3;
+	--line: #efe3d6;
+	--line-strong: #d9c9b8;
+
+	/* Text */
+	--ink: #241a12;
+	--ink-2: #5e5045;
+	--ink-3: #75675a;
+
+	/* Brand. Orange never means gain or loss. */
+	--accent: #f47a20;
+	--on-accent: #241a12;
+	--accent-soft: #fde7d3;
+	--accent-line: #d9600f;
+	--accent-text: #b4500a;
+	--context-line: #75675a;
+
+	/* Projection band and goal line */
+	--chart-band: #f47a20;
+	--chart-reference: #5e5045;
+
+	/* State. Always shown with a sign or icon and a label. */
+	--gain: #17784d;
+	--loss: #c4314b;
+	--warn: #8a5a00;
+	--critical: #a32035;
+
+	/* Categorical, for later iterations */
+	--series-1: #d9600f;
+	--series-2: #2f7fc0;
+	--series-3: #b8860b;
+	--series-4: #8a4fb5;
+	--series-5: #873b26;
+	--series-6: #3043bc;
+	--series-7: #cb6fa0;
+	--series-other: #726e6a;
+
+	/* Depth: one soft warm shadow on light cards */
+	--shadow-1: 0 1px 2px rgb(36 26 18 / 6%), 0 8px 24px rgb(36 26 18 / 8%);
+
+	/* Type */
+	--font: system-ui, sans-serif;
+	--text-xs: 12px;
+	--text-sm: 14px;
+	--text-md: 16px;
+	--text-lg: 20px;
+	--text-xl: 28px;
+	--text-hero: clamp(44px, 7vw, 64px);
+	--weight-regular: 400;
+	--weight-medium: 500;
+	--weight-bold: 600;
+
+	/* Spacing */
+	--space-1: 4px;
+	--space-2: 8px;
+	--space-3: 12px;
+	--space-4: 16px;
+	--space-5: 24px;
+	--space-6: 32px;
+	--space-7: 48px;
+	--space-8: 64px;
+
+	/* Radius */
+	--radius-sm: 8px;
+	--radius-md: 12px;
+	--radius-lg: 20px;
+	--radius-pill: 999px;
+
+	/* Motion */
+	--motion-fast: 120ms;
+	--motion-base: 220ms;
+	--motion-draw: 600ms;
+	--ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+	/* Layout */
+	--page-max: 1200px;
+	--bp-phone: 640px;
+	--bp-desktop: 1024px;
+	--touch-min: 44px;
+	--hairline: 1px;
+	--line-width: 2px;
+	--swatch-col: 240px;
+	--tile-col: 180px;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme='light']) {
+		color-scheme: dark;
+
+		--page: #15100c;
+		--surface-1: #1f1812;
+		--surface-2: #2a2119;
+		--line: #352b22;
+		--line-strong: #4a3d31;
+
+		--ink: #f7eee6;
+		--ink-2: #cdbfb2;
+		--ink-3: #a89888;
+
+		--accent: #ff8a3d;
+		--on-accent: #241a12;
+		--accent-soft: #3a2415;
+		--accent-line: #ff8a3d;
+		--accent-text: #ff9a55;
+		--context-line: #a89888;
+
+		--chart-band: #ff8a3d;
+		--chart-reference: #cdbfb2;
+
+		--gain: #4cc38a;
+		--loss: #ff6b81;
+		--warn: #e0b23c;
+		--critical: #ff6b81;
+
+		--series-1: #e8691c;
+		--series-2: #2a9fc4;
+		--series-3: #b38a14;
+		--series-4: #9a74da;
+		--series-5: #a1523d;
+		--series-6: #3061d8;
+		--series-7: #c84091;
+		--series-other: #b0aca8;
+
+		--shadow-1: none;
+	}
+}
+
+:root[data-theme='dark'] {
+	color-scheme: dark;
+
+	--page: #15100c;
+	--surface-1: #1f1812;
+	--surface-2: #2a2119;
+	--line: #352b22;
+	--line-strong: #4a3d31;
+
+	--ink: #f7eee6;
+	--ink-2: #cdbfb2;
+	--ink-3: #a89888;
+
+	--accent: #ff8a3d;
+	--on-accent: #241a12;
+	--accent-soft: #3a2415;
+	--accent-line: #ff8a3d;
+	--accent-text: #ff9a55;
+	--context-line: #a89888;
+
+	--chart-band: #ff8a3d;
+	--chart-reference: #cdbfb2;
+
+	--gain: #4cc38a;
+	--loss: #ff6b81;
+	--warn: #e0b23c;
+	--critical: #ff6b81;
+
+	--series-1: #e8691c;
+	--series-2: #2a9fc4;
+	--series-3: #b38a14;
+	--series-4: #9a74da;
+	--series-5: #a1523d;
+	--series-6: #3061d8;
+	--series-7: #c84091;
+	--series-other: #b0aca8;
+
+	--shadow-1: none;
+}

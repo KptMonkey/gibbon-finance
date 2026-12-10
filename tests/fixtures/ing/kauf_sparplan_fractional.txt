@@ -1,0 +1,28 @@
+Depotinhaber: REDACTEDREDACTED
+Direkt-Depot Nr.: REDACTED
+Datum: 05.03.2024
+Seite: 1 von 1
+Wertpapierabrechnung Kauf aus Sparplan
+Ordernummer 100000003.001
+ISIN (WKN) DEEXAMPLE011 (EX0001)
+Wertpapierbezeichnung Example Europe 600 ETF DE
+Inhaber-Anteile
+Nominale Stück 3,12500
+Kurs EUR 48,00
+Handelsplatz Xetra
+Ausführungstag / -zeit 04.03.2024 um 08:04:00 Uhr
+Kurswert EUR 150,00
+Zwischensumme EUR 150,00
+Endbetrag zu Ihren Lasten EUR 150,00
+Abrechnungs-IBAN REDACTED
+Valuta 06.03.2024
+Wertpapiere zugunsten Girosammelverwahrung.
+BeiFragenbesuchenSieunseinfachunterwww.ing.de/wertpapierwissen-dagibtesvieleschnelle
+Antworten.OdersendenSieunseineE-Mailaninfo@ing.de.
+T_REDACTED
+ING-DiBa AG · 60628 Frankfurt am Main
+Herrn
+REDACTED
+REDACTED
+REDACTED
+Example Bank AG · Example Street 1 · 12345 Example City

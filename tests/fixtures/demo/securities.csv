@@ -1,0 +1,9 @@
+isin,ticker,sector,region,asset_class,currency,note
+XX0DEMOWRLD1,DEMW.DE,Diversified,World,ETF,EUR,
+XX0DEMOTECH2,DEMT,Technology,USA,Stock,USD,
+XX0DEMOBANK3,,Financials,Germany,Stock,EUR,no ticker on purpose (demo)
+XX0DEMOENRG4,DEME.L,Energy,UK,Stock,GBP,
+XX0DEMOHLTH5,DEMH.DE,Health,USA,Stock,EUR,
+XX0DEMOSMLL6,DEMS.DE,,,,EUR,unclassified on purpose (demo)
+XX0DEMOEMRG7,DEMM.DE,Diversified,Emerging markets,ETF,EUR,
+XX0DEMOBOND8,DEMB.DE,Bonds,Europe,ETF,EUR,

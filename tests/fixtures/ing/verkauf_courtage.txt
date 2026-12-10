@@ -1,0 +1,47 @@
+Depotinhaber: REDACTEDREDACTED
+Direkt-Depot Nr.: REDACTED
+Herrn
+Datum: 09.08.2024
+REDACTED
+Seite: 1 von 2
+REDACTED
+12345 Musterstadt
+Wertpapierabrechnung Verkauf
+Ordernummer 100000006.001
+ISIN (WKN) CAEXAMPLE078 (EX0007)
+Wertpapierbezeichnung Example Biotech Corp.
+Registered Shares New o.N.
+Nominale Stück 6.000,00
+Kurs EUR 0,002
+Handelsplatz München
+Ausführungstag / -zeit 09.08.2024 um 16:23:43 Uhr
+Kurswert EUR 12,00
+Courtage EUR 0,75
+Handelsplatzgebühr EUR 1,90
+Provision EUR 4,95
+Endbetrag zu Ihren Gunsten EUR 4,40
+Abrechnungs-IBAN REDACTED
+Valuta 13.08.2024
+Wertpapiere zulasten Wertpapierrechnung Kanada.
+Diese Order wurde mit folgendem Limit / -typ erteilt: 0,0005 EUR
+Weiter geht es auf Seite 2.
+T_REDACTED
+ING-DiBa AG · 60628 Frankfurt am Main
+Example Bank AG · Example Street 1 · 12345 Example City
+Depotinhaber: REDACTEDREDACTED
+Direkt-Depot Nr.: REDACTED
+Datum: 09.08.2024
+Seite: 2 von 2
+Ordernummer 100000006.001
+ISIN (WKN) CAEXAMPLE078 (EX0007)
+Veräußerungsverlust nach Differenzmethode -1.000,00 EUR
+Mit Verrechnungstopf Aktien verrechnet 1.000,00 EUR
+Verrechnungstopf Aktien vor Geschäft 0,00 EUR
+Verrechnungstopf Aktien nach Geschäft 1.000,00 EUR
+Verrechnungstopf Allgemein vor Geschäft 0,00 EUR
+Verrechnungstopf Allgemein nach Geschäft 0,00 EUR
+Verrechnungstopf ausländ. Quellensteuer vor Geschäft 0,00 EUR
+Verrechnungstopf ausländ. Quellensteuer nach Geschäft 0,00 EUR
+Sparer-Pauschbetrag nach Geschäft 500,00 EUR
+BeiFragenbesuchenSieunseinfachunterwww.ing.de/wertpapierwissen-dagibtesvieleschnelle
+Antworten.

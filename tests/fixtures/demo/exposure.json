@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "funds": [
+    {
+      "isin": "XX0DEMOWRLD1",
+      "as_of": "2026-09-30",
+      "countries": [
+        {
+          "name": "United States",
+          "pct": "62"
+        },
+        {
+          "name": "Japan",
+          "pct": "8"
+        },
+        {
+          "name": "United Kingdom",
+          "pct": "6"
+        },
+        {
+          "name": "France",
+          "pct": "4"
+        },
+        {
+          "name": "Switzerland",
+          "pct": "4"
+        },
+        {
+          "name": "Germany",
+          "pct": "3"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Information Technology",
+          "pct": "25"
+        },
+        {
+          "name": "Financials",
+          "pct": "16"
+        },
+        {
+          "name": "Health Care",
+          "pct": "12"
+        },
+        {
+          "name": "Consumer Discretionary",
+          "pct": "11"
+        },
+        {
+          "name": "Industrials",
+          "pct": "11"
+        },
+        {
+          "name": "Communication Services",
+          "pct": "8"
+        },
+        {
+          "name": "Consumer Staples",
+          "pct": "7"
+        },
+        {
+          "name": "Energy",
+          "pct": "4"
+        },
+        {
+          "name": "Materials",
+          "pct": "3"
+        },
+        {
+          "name": "Utilities",
+          "pct": "2"
+        }
+      ]
+    },
+    {
+      "isin": "XX0DEMOEMRG7",
+      "as_of": "2026-06-30",
+      "countries": [
+        {
+          "name": "China",
+          "pct": "30"
+        },
+        {
+          "name": "India",
+          "pct": "20"
+        },
+        {
+          "name": "Taiwan",
+          "pct": "17"
+        },
+        {
+          "name": "South Korea",
+          "pct": "11"
+        },
+        {
+          "name": "Brazil",
+          "pct": "5"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Information Technology",
+          "pct": "24"
+        },
+        {
+          "name": "Financials",
+          "pct": "22"
+        },
+        {
+          "name": "Consumer Discretionary",
+          "pct": "13"
+        },
+        {
+          "name": "Communication Services",
+          "pct": "9"
+        }
+      ]
+    },
+    {
+      "isin": "XX0DEMOBOND8",
+      "as_of": "2026-09-30",
+      "countries": [
+        {
+          "name": "Germany",
+          "pct": "40"
+        },
+        {
+          "name": "France",
+          "pct": "30"
+        },
+        {
+          "name": "Italy",
+          "pct": "15"
+        }
+      ],
+      "sectors": []
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+Depotinhaber: REDACTEDREDACTED
+Direkt-Depot Nr.: REDACTED
+Herrn
+Datum: 17.05.2024
+REDACTED
+Seite: 1 von 2
+REDACTED
+REDACTED
+Wertpapierabrechnung Verkauf
+Ordernummer 100000005.001
+ISIN (WKN) USEXAMPLE049 (EX0004)
+Wertpapierbezeichnung Example Devices Inc. Registered Shares o.N.
+Nominale Stück 3,00
+Kurs EUR 200,00
+Handelsplatz Direkthandel
+Ausführungstag / -zeit 17.05.2024 um 21:00:41 Uhr
+Kurswert EUR 600,00
+Kapitalertragsteuer 25,00% EUR 50,00
+Solidaritätszuschlag 5,50% EUR 2,75
+Provision EUR 6,00
+Endbetrag zu Ihren Gunsten EUR 541,25
+Abrechnungs-IBAN REDACTED
+Valuta 21.05.2024
+Wertpapiere zulasten Girosammelverwahrung.
+Jahressteuerbescheinigungfolgt.
+Weiter geht es auf Seite 2.
+T_REDACTED
+ING-DiBa AG · 60628 Frankfurt am Main
+Example Bank AG · Example Street 1 · 12345 Example City
+Depotinhaber: REDACTEDREDACTED
+Direkt-Depot Nr.: REDACTED
+Datum: 17.05.2024
+Seite: 2 von 2
+Ordernummer 100000005.001
+ISIN (WKN) USEXAMPLE049 (EX0004)
+Veräußerungsgewinn nach Differenzmethode 200,00 EUR
+KapSt-pflichtiger Kapitalertrag 200,00 EUR
+Bemessungsgrundlage für KapSt 200,00 EUR
+Es wurde keine Kirchensteuer einbehalten.
+BeiFragenbesuchenSieunseinfachunterwww.ing.de/wertpapierwissen-dagibtesvieleschnelle
+Antworten.OdersendenSieunseineE-Mailaninfo@ing.de.

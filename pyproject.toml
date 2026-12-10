@@ -1,0 +1,40 @@
+[project]
+name = "gibbon-finance"
+version = "0.1.0"
+description = "Local personal finance visualiser"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.143.3",
+    "pdfplumber>=0.11.10",
+    "pydantic>=2.14.1",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[project.optional-dependencies]
+# Network code. `just fetch-market` and `just dev` (for the Import button) install it; a normal
+# sync has none.
+market = ["yfinance"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["real_data: opens private PDFs under data/ (user only)"]
+addopts = "-m 'not real_data'"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest>=9.1.1",
+    "ruff>=0.17.1",
+]

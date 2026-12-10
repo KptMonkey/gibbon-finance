@@ -1,0 +1,30 @@
+Depotinhaber: REDACTEDREDACTED
+Direkt-Depot Nr.: REDACTED
+Datum: 20.06.2024
+Seite: 1 von 1
+Wertpapierabrechnung Kauf
+Ordernummer 100000002.001
+ISIN (WKN) ATEXAMPLE031 (EX0003)
+Wertpapierbezeichnung Example Bond Fund One
+Inhaber-Anteile R o.N.
+Nominale Stück 35,00
+Kurs EUR 91,113
+Handelsplatz Direkthandel
+Ausführungstag / -zeit 19.06.2024 um 12:20:10 Uhr
+Kurswert EUR 3.188,96
+Zwischensumme EUR 3.188,96
+Endbetrag zu Ihren Lasten EUR 3.188,96
+Abrechnungs-IBAN REDACTED
+Valuta 24.06.2024
+Wertpapiere zugunsten Girosammelverwahrung.
+EntdeckenSieunsereAktionenfürIhrDirekt-Depot.
+Übrigens-Depotempfehlenlohntsich:www.ing.de/werben
+BeiFragenbesuchenSieunseinfachunterwww.ing.de/wertpapierwissen-dagibtesvieleschnelle
+Antworten.
+T_REDACTED
+ING-DiBa AG · 60628 Frankfurt am Main
+Herrn
+REDACTED
+REDACTED
+12345 Musterstadt
+Example Bank AG · Example Street 1 · 12345 Example City

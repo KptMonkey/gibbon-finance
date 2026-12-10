@@ -1,0 +1,64 @@
+{
+  "statement_id": "demo:depot:2022-09-30",
+  "date": "2022-09-30",
+  "positions": [
+    {
+      "isin": "XX0DEMOBANK3",
+      "name": "Demo Bank AG",
+      "qty": "85",
+      "currency": "EUR",
+      "price": "61.77",
+      "market_value": "5250.45"
+    },
+    {
+      "isin": "XX0DEMOEMRG7",
+      "name": "Demo Emerging ETF",
+      "qty": "16.5555",
+      "currency": "EUR",
+      "price": "28.24",
+      "market_value": "467.53"
+    },
+    {
+      "isin": "XX0DEMOENRG4",
+      "name": "Demo Energy plc",
+      "qty": "200",
+      "currency": "EUR",
+      "price": "32.54",
+      "market_value": "6508.00"
+    },
+    {
+      "isin": "XX0DEMOHLTH5",
+      "name": "Demo Health Corp",
+      "qty": "60",
+      "currency": "EUR",
+      "price": "101.28",
+      "market_value": "6076.80"
+    },
+    {
+      "isin": "XX0DEMOSMLL6",
+      "name": "Demo Small Cap ETF",
+      "qty": "33.0302",
+      "currency": "EUR",
+      "price": "39.10",
+      "market_value": "1291.48"
+    },
+    {
+      "isin": "XX0DEMOTECH2",
+      "name": "Demo Tech Inc.",
+      "qty": "8",
+      "currency": "EUR",
+      "price": "111.12",
+      "market_value": "888.96"
+    },
+    {
+      "isin": "XX0DEMOWRLD1",
+      "name": "Demo World ETF",
+      "qty": "42.8887",
+      "currency": "EUR",
+      "price": "72.57",
+      "market_value": "3112.43"
+    }
+  ],
+  "source_module": "demo",
+  "source_file": "depot_2022-09-30.json"
+}

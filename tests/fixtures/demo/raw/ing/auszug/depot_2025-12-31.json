@@ -1,0 +1,72 @@
+{
+  "statement_id": "demo:depot:2025-12-31",
+  "date": "2025-12-31",
+  "positions": [
+    {
+      "isin": "XX0DEMOBANK3",
+      "name": "Demo Bank AG",
+      "qty": "70",
+      "currency": "EUR",
+      "price": "68.46",
+      "market_value": "4792.20"
+    },
+    {
+      "isin": "XX0DEMOBOND8",
+      "name": "Demo Bond ETF",
+      "qty": "48.6026",
+      "currency": "EUR",
+      "price": "50.60",
+      "market_value": "2459.29"
+    },
+    {
+      "isin": "XX0DEMOEMRG7",
+      "name": "Demo Emerging ETF",
+      "qty": "83.0572",
+      "currency": "EUR",
+      "price": "31.19",
+      "market_value": "2590.55"
+    },
+    {
+      "isin": "XX0DEMOENRG4",
+      "name": "Demo Energy plc",
+      "qty": "240",
+      "currency": "EUR",
+      "price": "23.64",
+      "market_value": "5673.60"
+    },
+    {
+      "isin": "XX0DEMOHLTH5",
+      "name": "Demo Health Corp",
+      "qty": "105",
+      "currency": "EUR",
+      "price": "125.39",
+      "market_value": "13165.95"
+    },
+    {
+      "isin": "XX0DEMOSMLL6",
+      "name": "Demo Small Cap ETF",
+      "qty": "74.8852",
+      "currency": "EUR",
+      "price": "45.98",
+      "market_value": "3443.22"
+    },
+    {
+      "isin": "XX0DEMOTECH2",
+      "name": "Demo Tech Inc.",
+      "qty": "61",
+      "currency": "EUR",
+      "price": "50.98",
+      "market_value": "3109.78"
+    },
+    {
+      "isin": "XX0DEMOWRLD1",
+      "name": "Demo World ETF",
+      "qty": "104.1600",
+      "currency": "EUR",
+      "price": "103.60",
+      "market_value": "10790.98"
+    }
+  ],
+  "source_module": "demo",
+  "source_file": "depot_2025-12-31.json"
+}

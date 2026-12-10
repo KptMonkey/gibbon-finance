@@ -1,0 +1,56 @@
+{
+  "statement_id": "demo:depot:2021-09-30",
+  "date": "2021-09-30",
+  "positions": [
+    {
+      "isin": "XX0DEMOBANK3",
+      "name": "Demo Bank AG",
+      "qty": "60",
+      "currency": "EUR",
+      "price": "58.33",
+      "market_value": "3499.80"
+    },
+    {
+      "isin": "XX0DEMOENRG4",
+      "name": "Demo Energy plc",
+      "qty": "50",
+      "currency": "EUR",
+      "price": "38.10",
+      "market_value": "1905.00"
+    },
+    {
+      "isin": "XX0DEMOHLTH5",
+      "name": "Demo Health Corp",
+      "qty": "15",
+      "currency": "EUR",
+      "price": "95.22",
+      "market_value": "1428.30"
+    },
+    {
+      "isin": "XX0DEMOSMLL6",
+      "name": "Demo Small Cap ETF",
+      "qty": "17.3195",
+      "currency": "EUR",
+      "price": "35.36",
+      "market_value": "612.42"
+    },
+    {
+      "isin": "XX0DEMOTECH2",
+      "name": "Demo Tech Inc.",
+      "qty": "5",
+      "currency": "EUR",
+      "price": "92.59",
+      "market_value": "462.95"
+    },
+    {
+      "isin": "XX0DEMOWRLD1",
+      "name": "Demo World ETF",
+      "qty": "19.3964",
+      "currency": "EUR",
+      "price": "64.38",
+      "market_value": "1248.74"
+    }
+  ],
+  "source_module": "demo",
+  "source_file": "depot_2021-09-30.json"
+}
